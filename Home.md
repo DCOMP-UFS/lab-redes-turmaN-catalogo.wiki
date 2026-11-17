@@ -1,7 +1,7 @@
 # 🌐 Catálogo Corporativo de Soluções de Rede
 
 Bem-vindo ao portal oficial de soluções de infraestrutura e serviços gerenciados de rede.  
-Aqui você encontra **34 soluções prontas para implantação local** na sua empresa, com instalação técnica assistida e ambiente de demonstração na nuvem para avaliação imediata.
+Aqui você encontra **soluções prontas para implantação local** na sua empresa, com instalação técnica assistida e ambiente de demonstração na nuvem para avaliação imediata.
 
 > 💡 **Como navegar:** Escolha a necessidade da sua empresa no menu abaixo, compare o investimento estimado em equipamentos e clique em **📘 Acessar Manual** para ver a lista de compras detalhada e testar o sistema na nuvem.
 
