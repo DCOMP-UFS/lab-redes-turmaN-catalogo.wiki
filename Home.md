@@ -18,8 +18,8 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **NetWatch Pro** *(Exemplo)* | TechInfra Soluções *(Carlos Souza)* | 🟢 Baixo *(até R$ 50.00)* | [📘 Acessar Manual](./NetWatch-Pro) |
-| **[Nome do Serviço]** | [Nome da Empresa] *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **NetWatch Pro** *(Exemplo)* |  *(Carlos Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NetWatch-Pro) |
+| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
@@ -31,7 +31,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
 | **ShieldGate Corp** *(Exemplo)* | SeguraNet TI *(Maria Clara)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./ShieldGate-Corp) |
-| **[Nome do Serviço]** | [Nome da Empresa] *(Nome do Aluno)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
@@ -42,8 +42,8 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AirFlow Business** *(Exemplo)* | ConectaMais *(João Pedro)* | 🟢 Baixo *(até R$ 1.500)* | [📘 Acessar Manual](./AirFlow-Business) |
-| **[Nome do Serviço]** | [Nome da Empresa] *(Nome do Aluno)* | 🟢 Baixo *(até R$ 1.500)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **AirFlow Business** *(Exemplo)* | *(João Pedro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AirFlow-Business) |
+| **[Nome do Serviço]** | *(Nome do Aluno)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
@@ -54,8 +54,8 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AssetControl 360** *(Exemplo)* | GestãoÁgil *(Ana Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AssetControl-360) |
-| **[Nome do Serviço]** | [Nome da Empresa] *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **AssetControl 360** *(Exemplo)* | *(Ana Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AssetControl-360) |
+| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
@@ -66,8 +66,8 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **SafeVault Local** *(Exemplo)* | DataGuard *(Lucas Lima)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SafeVault-Local) |
-| **[Nome do Serviço]** | [Nome da Empresa] *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
+| **SafeVault Local** *(Exemplo)* | *(Lucas Lima)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SafeVault-Local) |
+| **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
 
