@@ -18,7 +18,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **NetWatch Pro** *(Exemplo)* |  *(Carlos Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NetWatch-Pro) |
+| **Viu Pro** *(Exemplo)* |  *(Carlos Souza)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./NetWatch-Pro) |
 | **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
@@ -42,7 +42,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AirFlow Business** *(Exemplo)* | *(João Pedro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AirFlow-Business) |
+| **AirFlower Business** *(Exemplo)* | *(João Pedro)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AirFlow-Business) |
 | **[Nome do Serviço]** | *(Nome do Aluno)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
@@ -54,7 +54,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **AssetControl 360** *(Exemplo)* | *(Ana Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AssetControl-360) |
+| **AssetController 360** *(Exemplo)* | *(Ana Silva)* | 🟢 Baixo *(até R$ 50.000)* | [📘 Acessar Manual](./AssetControl-360) |
 | **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
@@ -66,7 +66,7 @@ Aqui você encontra **soluções prontas para implantação local** na sua empre
 
 | Solução / Serviço | Empresa Fornecedora | Investimento em Hardware | Documentação e Teste |
 | :--- | :--- | :---: | :---: |
-| **SafeVault Local** *(Exemplo)* | *(Lucas Lima)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SafeVault-Local) |
+| **Safety Local** *(Exemplo)* | *(Lucas Lima)* | 🔴 Alto *(acima de R$ 200.000)* | [📘 Acessar Manual](./SafeVault-Local) |
 | **[Nome do Serviço]** |  *(Nome do Aluno)* | 🟡 Médio *(R$ 50.000 a R$ 200.000)* | [📘 Acessar Manual](./Link-Do-Manual) |
 
 ⬆ [Voltar ao topo](#-catálogo-corporativo-de-soluções-de-rede)
